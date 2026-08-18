@@ -6,6 +6,8 @@ This repository contains full source code for the frontend part of the package g
 
 This is a rewrite of Package on new engine - **Flutter**. Original version on Unity will not be published, because it's so legacy.
 
+Product notes and future ideas (in Russian) live in [`IDEAS.md`](IDEAS.md).
+
 ## 🗄️ Backend
 
 To test application you need to have running backend. You can learn how to do it from [this link](https://github.com/triangle-int/package-game-backend-5)
